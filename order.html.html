@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สั่งซื้อสินค้า — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .order-wrapper {
+      max-width: 640px;
+      margin: 0 auto;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-thin);
+      padding: 56px 48px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .form-actions {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-actions .btn {
+      width: 100%;
+    }
+
+    .form-note-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .order-wrapper {
+        padding: 36px 24px;
+      }
+
+      .form-row-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          <li><a href="order.html" class="active">สั่งซื้อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Order Section -->
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Place Your Order</span>
+        <h1>แบบฟอร์มสั่งซื้อสินค้า</h1>
+        <p>กรุณากรอกข้อมูลสำหรับการจัดส่งและตรวจสอบรายการสินค้าด้านล่าง</p>
+      </div>
+
+      <div class="order-wrapper">
+        <form id="orderForm">
+          <div class="form-group">
+            <label for="customerName" class="form-label">ชื่อลูกค้า *</label>
+            <input type="text" id="customerName" name="customerName" class="form-control" placeholder="ระบุชื่อ-นามสกุล หรือชื่อผู้รับ" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact" class="form-label">เบอร์โทร / Line ID *</label>
+            <input type="text" id="contact" name="contact" class="form-control" placeholder="ระบุเบอร์โทรศัพท์ หรือ Line ID สำหรับติดต่อกลับ" required>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="items" class="form-label">รายการสินค้า *</label>
+              <input type="text" id="items" name="items" class="form-control" placeholder="ระบุชื่อสินค้าและจำนวน" required>
+            </div>
+
+            <div class="form-group">
+              <label for="total" class="form-label">จำนวนเงินรวม (บาท) *</label>
+              <input type="number" id="total" name="total" class="form-control" placeholder="0" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="note" class="form-label">หมายเหตุ / ที่อยู่จัดส่ง</label>
+            <textarea id="note" name="note" rows="4" class="form-control" placeholder="ระบุที่อยู่จัดส่ง หรือรายละเอียดเพิ่มเติม (ถ้ามี)"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">ยืนยันสั่งซื้อ</button>
+            <span class="form-note-hint">ทีมงานจะติดต่อกลับเพื่อยืนยันยอดและแจ้งรายละเอียดการจัดส่ง</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <p>เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+      <div class="footer-copy">
+        &copy; 2026 Body Scent. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

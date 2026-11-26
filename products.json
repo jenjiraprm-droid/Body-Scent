@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fresh-spray-30",
+    "name": "Body Scent Spray - Fresh (30ml)",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "พกพาความสดชื่นโปร่งสบายไปเติมความตื่นตัวได้ทุกที่ทุกเวลา ในขนาดกะทัดรัดที่พร้อมให้คุณลองสัมผัสกลิ่นสะอาดสุดเฟรช"
+  },
+  {
+    "id": "fresh-spray-100",
+    "name": "Body Scent Spray - Fresh (100ml)",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "ฉีดความสดชื่นสะอาดสะอ้านให้ผิวกายได้เต็มที่ในทุกเช้า เพื่อความรู้สึกเบาสบายและกระปรี้กระเปร่าตลอดวัน"
+  },
+  {
+    "id": "sweet-spray-30",
+    "name": "Body Scent Spray - Sweet (30ml)",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "เติมความน่ารักอ่อนโยนและอบอุ่นใจได้ระหว่างวัน ด้วยขนาดทดลองพกพาง่ายที่มอบกลิ่นหวานละมุนอย่างเป็นธรรมชาติ"
+  },
+  {
+    "id": "sweet-spray-100",
+    "name": "Body Scent Spray - Sweet (100ml)",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "โอบกอดผิวกายด้วยความหวานแผ่วเบาที่ให้ความรู้สึกอบอุ่นสบายใจ ใช้ฉีดได้เป็นประจำทุกวันเพื่อลุคที่ดูอ่อนโยน"
+  },
+  {
+    "id": "confident-spray-30",
+    "name": "Body Scent Spray - Confident (30ml)",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "ตัวช่วยเรียกความมั่นใจแบบเร่งด่วนก่อนเข้าประชุมหรือพบปะผู้คน ด้วยกลิ่นหอมสะอาดดูดีในขวดขนาดพกพา"
+  },
+  {
+    "id": "confident-spray-100",
+    "name": "Body Scent Spray - Confident (100ml)",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "น้ำหอมคู่ใจสำหรับวันทำงานและวันสำคัญ ที่ช่วยเสริมภาพลักษณ์ให้ดูนิ่ง สะอาด และน่าเชื่อถือตั้งแต่เช้าจรดเย็น"
+  },
+  {
+    "id": "romance-spray-30",
+    "name": "Body Scent Spray - Romance (30ml)",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "พกเสน่ห์ความอบอุ่นน่าหลงใหลติดกระเป๋าไว้เปลี่ยนมู้ดในทุกโอกาสพิเศษ ด้วยขนาดทดลองที่ให้คุณตกหลุมรักได้ง่ายๆ"
+  },
+  {
+    "id": "romance-spray-100",
+    "name": "Body Scent Spray - Romance (100ml)",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "มอบความหอมหวานที่ลุ่มลึกและชวนจดจำ เพื่อสร้างบรรยากาศสุดโรแมนติกและเสน่ห์ที่ดึงดูดใจในทุกการเคลื่อนไหว"
+  },
+  {
+    "id": "fresh-rollon-50",
+    "name": "Body Scent Roll-On - Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "ปกป้องมั่นใจพร้อมมอบสัมผัสเย็นสบายและกลิ่นหอมสะอาดสดชื่นใต้วงแขน ให้คุณคล่องตัวและตื่นตัวตลอดวัน"
+  },
+  {
+    "id": "sweet-rollon-50",
+    "name": "Body Scent Roll-On - Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "ดูแลผิวใต้วงแขนอย่างอ่อนโยนพร้อมกลิ่นหอมหวานละมุนแผ่วเบา มอบความรู้สึกสบายใจและมั่นใจในทุกกิจกรรม"
+  }
+]

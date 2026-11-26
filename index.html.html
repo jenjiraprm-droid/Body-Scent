@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Scent — กลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hero Section Specific Minimalist Luxury Styling */
+    .hero {
+      min-height: calc(100vh - 82px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 24px;
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-thin);
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      color: var(--accent-gold);
+      display: block;
+      margin-bottom: 28px;
+      font-weight: 500;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3.35rem);
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--text-primary);
+      margin-bottom: 44px;
+      letter-spacing: 0.015em;
+    }
+
+    .hero-divider {
+      width: 48px;
+      height: 1px;
+      background-color: var(--accent-gold);
+      margin: 0 auto 44px;
+    }
+
+    /* Mood Card Link Wrapper */
+    .mood-card-link {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      height: 100%;
+    }
+
+    .mood-card-eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .mood-card-cta {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.75;
+      transition: var(--transition);
+    }
+
+    .mood-card-link:hover .mood-card-cta {
+      opacity: 1;
+      color: var(--accent-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          <li><a href="order.html">สั่งซื้อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-eyebrow">Body Scent Fragrance Collection</span>
+      <h1 class="hero-title">
+        Body Scent — เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ
+      </h1>
+      <div class="hero-divider"></div>
+      <a href="product.html" class="btn">ดูสินค้าทั้งหมด</a>
+    </div>
+  </section>
+
+  <!-- 4 Moods Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Curated by Mood</span>
+        <h2>เลือกกลิ่นหอมที่สะท้อนตัวตนของคุณ</h2>
+        <p>สำรวจคอลเลกชันน้ำหอมฉีดตัวและโรลออนที่รังสรรค์ขึ้นตาม 4 บุคลิกและอารมณ์ในแต่ละวัน</p>
+      </div>
+
+      <div class="grid-4">
+        <!-- Mood 1: Fresh -->
+        <a href="product.html?mood=fresh" class="mood-card mood-card-link" data-mood="fresh">
+          <div>
+            <span class="mood-card-eyebrow">
+              <span class="mood-dot"></span>01 / Fresh
+            </span>
+            <h3 class="mood-underline">สดชื่น (Fresh)</h3>
+            <p>ปลุกความกระปรี้กระเปร่าให้พร้อมรับเช้าวันใหม่ด้วยกลิ่นอายที่โปร่งเบาและสะอาดสะอ้าน มอบความรู้สึกเบาสบายผิวราวกับเพิ่งอาบน้ำเสร็จใหม่ๆ ตลอดวัน</p>
+          </div>
+          <span class="mood-card-cta">สำรวจกลิ่น Fresh &rarr;</span>
+        </a>
+
+        <!-- Mood 2: Sweet -->
+        <a href="product.html?mood=sweet" class="mood-card mood-card-link" data-mood="sweet">
+          <div>
+            <span class="mood-card-eyebrow">
+              <span class="mood-dot"></span>02 / Sweet
+            </span>
+            <h3 class="mood-underline">หวานละมุน (Sweet)</h3>
+            <p>สัมผัสความอ่อนโยนที่ชวนให้รู้สึกอบอุ่นและสบายใจ ด้วยความหวานที่แผ่วเบากำลังดี ช่วยเติมเสน่ห์ความน่ารักสดใสอย่างเป็นธรรมชาติโดยไม่เลี่ยนจนเกินไป</p>
+          </div>
+          <span class="mood-card-cta">สำรวจกลิ่น Sweet &rarr;</span>
+        </a>
+
+        <!-- Mood 3: Confident -->
+        <a href="product.html?mood=confident" class="mood-card mood-card-link" data-mood="confident">
+          <div>
+            <span class="mood-card-eyebrow">
+              <span class="mood-dot"></span>03 / Confident
+            </span>
+            <h3 class="mood-underline">มั่นใจ (Confident)</h3>
+            <p>เสริมบุคลิกให้ดูนิ่ง สุขุม และน่าเชื่อถือด้วยกลิ่นหอมสะอาดที่แฝงความเฉียบคม ช่วยให้คุณพร้อมรับมือกับทุกสถานการณ์และพบปะผู้คนได้อย่างเต็มภาคภูมิ</p>
+          </div>
+          <span class="mood-card-cta">สำรวจกลิ่น Confident &rarr;</span>
+        </a>
+
+        <!-- Mood 4: Romance -->
+        <a href="product.html?mood=romance" class="mood-card mood-card-link" data-mood="romance">
+          <div>
+            <span class="mood-card-eyebrow">
+              <span class="mood-dot"></span>04 / Romance
+            </span>
+            <h3 class="mood-underline">โรแมนติก (Romance)</h3>
+            <p>ดื่มด่ำกับความอบอุ่นที่นุ่มลึกและน่าหลงใหล ช่วยสร้างเสน่ห์ที่ชวนให้จดจำและดึงดูดใจ เหมาะสำหรับช่วงเวลาพิเศษที่ต้องการความประทับใจไม่รู้ลืม</p>
+          </div>
+          <span class="mood-card-cta">สำรวจกลิ่น Romance &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <p>เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+      <div class="footer-copy">
+        &copy; 2026 Body Scent. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

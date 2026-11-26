@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>รายการคำสั่งซื้อ (Admin) — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .table-container {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-thin);
+      overflow-x: auto;
+    }
+
+    #ordersTable {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    #ordersTable thead {
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    #ordersTable th {
+      padding: 18px 20px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    #ordersTable td {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border-thin);
+      color: var(--text-primary);
+      vertical-align: top;
+    }
+
+    #ordersTable tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    #ordersTable tbody tr:hover {
+      background-color: rgba(243, 239, 234, 0.45);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          <li><a href="admin.html" class="active">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Admin Orders Section -->
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Order Management</span>
+        <h1>รายการคำสั่งซื้อทั้งหมด</h1>
+        <p>ข้อมูลคำสั่งซื้อล่าสุดจากระบบ (เรียงจากรายการล่าสุดขึ้นก่อน)</p>
+      </div>
+
+      <div class="table-container">
+        <table id="ordersTable">
+          <thead>
+            <tr>
+              <th>วันเวลา</th>
+              <th>ชื่อลูกค้า</th>
+              <th>เบอร์โทร/Line</th>
+              <th>รายการสินค้า</th>
+              <th>จำนวนเงินรวม</th>
+              <th>หมายเหตุ</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <p>เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+      <div class="footer-copy">
+        &copy; 2026 Body Scent. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

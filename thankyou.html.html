@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ขอบคุณสำหรับคำสั่งซื้อ — Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .thankyou-section {
+      min-height: calc(100vh - 82px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 24px;
+    }
+
+    .thankyou-card {
+      max-width: 600px;
+      width: 100%;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-thin);
+      padding: 64px 48px;
+      text-align: center;
+    }
+
+    .thankyou-divider {
+      width: 40px;
+      height: 1px;
+      background-color: var(--accent-gold);
+      margin: 24px auto 28px;
+    }
+
+    .thankyou-card p {
+      color: var(--text-secondary);
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      .thankyou-card {
+        padding: 48px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          <li><a href="order.html">สั่งซื้อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Thank You Content -->
+  <main class="thankyou-section">
+    <div class="thankyou-card">
+      <span class="section-subtitle">Order Received</span>
+      <h1>ขอบคุณสำหรับคำสั่งซื้อ</h1>
+      <div class="thankyou-divider"></div>
+      <p>
+        เราได้รับข้อมูลคำสั่งซื้อของคุณเรียบร้อยแล้ว ทีมงาน Body Scent จะรีบดำเนินการตรวจสอบและติดต่อกลับตามช่องทางที่คุณระบุไว้โดยเร็วที่สุด
+      </p>
+      <a href="index.html" class="btn">กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <p>เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อทุกอารมณ์ของคุณ</p>
+      <div class="footer-copy">
+        &copy; 2026 Body Scent. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
